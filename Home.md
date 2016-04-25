@@ -9,7 +9,14 @@ Welcome to the mimicPatientView wiki!
 
 - add DT::datatable filters to table of Subjects
 - extend columns in original MIMIC db
-- loading bar for table
+- progress bar for table, like:
+
+  ```r
+  # progress bar
+  progress <- shiny::Progress$new()
+  progress$set(message = 'loading data')
+  progress$close()
+  ```
 
 ## Events Table
 
