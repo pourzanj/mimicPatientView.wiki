@@ -22,3 +22,4 @@ Welcome to the mimicPatientView wiki!
  
 * Alternative Use Cases / Workflows
   - rather than start with patients, start with events, and limit patients
+  - setup as tabs, so can tackle from multiple angles
